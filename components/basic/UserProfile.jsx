@@ -1,7 +1,7 @@
 export default function UserProfile({
     avatar = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZOMN__oIEb16p2V31qP0Ru5TXOQixqNHpCw&s", 
-    username ="tanpa nama", 
-    email = "tanpa email"
+    username ="Bahlil", 
+    email = "bahlilbahlul@gmail.com"
     }) {
     return <div className="flex items-center space-x-3">
         <div>
